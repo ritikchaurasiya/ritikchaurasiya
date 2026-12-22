@@ -19,28 +19,6 @@ Currently, I'm strengthening my expertise in **Java Full Stack Development** whi
 
 ---
 
-## 🛠️ Technical Skills
-
-### Programming Languages
-Java | Python | JavaScript
-
-### Backend Development
-Java | Spring Boot | Spring Data JPA | Hibernate | REST APIs
-
-### Frontend Development
-React.js | Tailwind CSS | JavaScript | HTML5 | CSS3 | Axios | Fetch API
-
-### Database
-MySQL | SQL
-
-### AI & Emerging Technologies
-Spring AI | Ollama | Large Language Models (Learning)
-
-### Tools & Platforms
-Git | GitHub | Eclipse IDE | IntelliJ IDEA | PyCharm | VS Code | Postman
-
----
-
 ## 📊 My Developer Focus
 
 | Area | Focus |
