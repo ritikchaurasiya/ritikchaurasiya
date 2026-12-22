@@ -98,6 +98,25 @@ Exploring AI integration into Java applications using Spring AI and locally runn
 - 🌐 Portfolio: [Visit My Portfolio](https://ritikchaurasiya.github.io/Ritik-Chaurasiya-FullStack-Developer)
 - 📧 Email: ritikchaurasiya2929@gmail.com
 
+## 🤝 Connect With Me
+
+\<p align="left">   
+  \<a href="[LINKEDIN](https://www.linkedin.com/in/ritik2929)">
+    \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+  \</a>   
+
+  \<a href="[Gmail](mailto\:ritikchaurasiya2929@gmail.com)">     
+    \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=flat\&logo=gmail\&logoColor=white)" alt="Gmail"/>   
+  \</a>   
+  \<a href="[Portfolio](https://ritikchaurasiya.github.io/Ritik-Chaurasiya-FullStack-Developer)">     
+    \<img src="[https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=flat\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   
+  \</a>   
+  \<a href="[Github](https://github.com/ritikchaurasiya)">     
+   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)" alt="GitHub"/>   
+  \</a> 
+\</p>
+
+
 ---
 
 ### 💡 My Philosophy
