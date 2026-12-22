@@ -41,43 +41,6 @@ Git | GitHub | Eclipse IDE | IntelliJ IDEA | PyCharm | VS Code | Postman
 
 ---
 
-## 💼 Featured Projects
-
-### 1. Blog & User Management Application
-A full-stack application combining blog management and user management functionalities.
-
-**Technologies:** React.js, Tailwind CSS, Spring Boot, Spring Data JPA, MySQL, Axios, Fetch API.
-
-**Key Features:**
-- Create, read, update and delete blog posts.
-- User registration and login functionality.
-- REST API integration between frontend and backend.
-- Database management using MySQL.
-
-### 2. Personal Developer Portfolio
-A responsive personal portfolio showcasing my skills, projects and developer journey.
-
-**Technologies:** HTML5, CSS3, JavaScript.
-
-**Key Features:**
-- Responsive user interface.
-- Personal introduction and skills showcase.
-- Project and contact sections.
-- Mobile-friendly navigation.
-
-### 3. AI-Powered Applications (Learning & Development)
-Exploring AI integration into Java applications using Spring AI and locally running LLMs with Ollama.
-
-**Technologies:** Java, Spring Boot, Spring AI, Ollama, MySQL.
-
-**Learning Focus:**
-- Integrating LLMs with Spring Boot.
-- Building AI-powered REST APIs.
-- Connecting AI applications with databases.
-- Developing intelligent search and data retrieval applications.
-
----
-
 ## 📊 My Developer Focus
 
 | Area | Focus |
@@ -97,12 +60,6 @@ Exploring AI integration into Java applications using Spring AI and locally runn
 - 💻 GitHub: [@ritikchaurasiya](https://github.com/ritikchaurasiya)
 - 🌐 Portfolio: [Visit My Portfolio](https://ritikchaurasiya.github.io/Ritik-Chaurasiya-FullStack-Developer)
 - 📧 Email: ritikchaurasiya2929@gmail.com
-
-## 🤝 Connect With Me
-
-\<p align="left">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="mailto\:YOUR_EMAIL_ADDRESS">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=flat\&logo=gmail\&logoColor=white)" alt="Gmail"/>   \</a>   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=flat\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>   \</a>   \<a href="[https://github.com/ritikchaurasiya](https://github.com/ritikchaurasiya)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a> \</p>
-
-
 
 ---
 
